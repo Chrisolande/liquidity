@@ -11,7 +11,7 @@ import torch
 
 # Competition Invariants
 SEED: int = 42
-N_SPLITS: int = 10
+N_SPLITS: int = 5
 EPS: float = 1e-6
 TARGET: str = "liquidity_stress_next_30d"
 ID_COL: str = "ID"
@@ -153,8 +153,6 @@ seed_everything(SEED)
 
 def get_default_dataset_paths() -> Tuple[str, str]:
     base_dirs = [
-        Path("/kaggle/input/datasets/olandeonyango/zindi-competition"),
-        Path("/kaggle/input/olandeonyango/zindi-competition"),
         Path("/kaggle/input/datasets/chrisolande2/zindi-competition"),
         Path("/kaggle/input/datasets/chrisolande/zindi-competition"),
         Path("/kaggle/input/chrisolande/zindi-competition"),
